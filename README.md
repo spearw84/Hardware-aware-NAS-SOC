@@ -77,6 +77,9 @@ against microcontroller-class engineering envelopes (ARM Cortex-M7 CMSIS-NN INT8
 for the FLOPs budget and Cortex-M3 SRAM capacity for the parameter budget). Post-training
 INT8 quantization is outside the scope of the released code, consistent with the paper.
 
+## Citation
+This code is archived on Zenodo with DOI 10.5281/zenodo.20529308. If you use it, please cite the archived release (see CITATION.cff) and the associated paper.
+
 ## License
 
 Released under the MIT License. See `LICENSE`.
