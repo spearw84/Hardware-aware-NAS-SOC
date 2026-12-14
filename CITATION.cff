@@ -20,6 +20,6 @@ authors:
     affiliation: "United States Naval Academy"
     email: zarrabia@usna.edu
 repository-code: "https://github.com/spearw84/Hardware-aware-NAS-SOC"
-version: v2.0.0
-date-released: 2026-12-15
+version: v2.0.1
+date-released: 2026-12-14
 doi: 10.5281/zenodo.20529307   # concept DOI — resolves to the latest version
