@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Hardware-Aware Multi-Objective NAS for Li-ion Battery SOC Estimation under Microcontroller-Class Constraints"
+abstract: >-
+  Companion code for a hardware-aware multi-objective neural architecture search
+  framework (NSGA-II and Random Search) for lithium-ion battery state-of-charge
+  estimation under microcontroller-class constraints, validated on the NASA and
+  CALCE battery datasets.
+type: software
+license: MIT
+authors:
+  - family-names: Hong
+    given-names: "Chang Woo"
+    affiliation: "United States Naval Academy; Naval Future Innovation Research Group, Republic of Korea Navy"
+  - family-names: Lee
+    given-names: Changmin
+    affiliation: "Yonsei University"
+  - family-names: Zarrabian
+    given-names: Sina
+    affiliation: "United States Naval Academy"
+    email: zarrabia@usna.edu
+repository-code: "https://github.com/spearw84/Hardware-aware-NAS-SOC"
+version: v2.0.0
+date-released: 2026-12-15
+doi: 10.5281/zenodo.20529307   # concept DOI — resolves to the latest version
