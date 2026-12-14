@@ -1,4 +1,5 @@
 # Version 2 (December 2026)
+v2.0.1 (14 Dec 2026): documentation only — corrected file paths in this change log; code and data identical to v2.0.0.
 
 ## CALCE SOC-reference correction and full re-run
 Version 1 initialized the CALCE SOC reference at 0.8 at the first row of each raw DST file. Only the 25 °C file begins at 80% SOC; the 0 °C and 45 °C files contain pre-DST segments, so their labels were offset or saturated. NASA labels (built per cycle from measured capacity) are not affected.
