@@ -1,7 +1,7 @@
 # Version 2 (December 2026)
 
 ## CALCE SOC-reference correction and full re-run
-Version 1 built the CALCE SOC reference by integrating current from the first row of each raw DST file with SOC = 0.8 assumed at that row. Only the 25 °C file begins at 80% SOC: the 0 °C file contains a conditioning discharge before the DST, so its labels were offset by about −0.17 and clipped to 0 early, and the 45 °C file contains a charge step, so its training-segment labels saturated at 1.0. NASA labels (built per cycle from measured capacity) are not affected.
+Version 1 initialized the CALCE SOC reference at 0.8 at the first row of each raw DST file. Only the 25 °C file begins at 80% SOC; the 0 °C and 45 °C files contain pre-DST segments, so their labels were offset or saturated. NASA labels (built per cycle from measured capacity) are not affected.
 
 Version 2 integrates from the DST start, initializes at SOC = 0.8, and normalizes by the charge actually delivered to cut-off at each temperature (1.76, 1.99, 2.11 Ah at 0, 25, 45 °C), so the reference reaches 0 at cut-off without clipping (`preprocessing/`, `calce_data_v3.npz`). The complete CALCE pipeline was re-run with the split, search space, 300-trial budget and seeds unchanged (`Hardware_aware_NAS_SOC_CALCE_V6.ipynb`, `results_CALCE/*_v6*`).
 
